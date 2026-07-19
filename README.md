@@ -1,2 +1,0 @@
-# python7
-ASSIGNMENT7
